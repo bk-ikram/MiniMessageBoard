@@ -4,7 +4,7 @@ A simple server-rendered message board built with **Node.js**, **Express**, and 
 
 ## 🚀 Live Demo
 
-👉 [https://minimessageboard-msq9.onrender.com](https://www.example.com)
+👉 [https://minimessageboard-msq9.onrender.com](https://minimessageboard-msq9.onrender.com)
 
 ## 📌 Features
 
