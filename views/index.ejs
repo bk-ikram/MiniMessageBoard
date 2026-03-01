@@ -1,0 +1,23 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="/styles.css">
+    </head>
+    <body>
+        <h1>Mini Message Board</h1>
+        <ul>
+            <% messages.map((m,i) => { %>
+            <li>
+                <div class="message">
+                    <h4 class="user"><%= m.user%>&nbsp;&nbsp;&nbsp;<%= m.added.toLocaleString()%></h4>
+                    <h4 class="content"><%= m.text %></h4>
+                    <a class="details" href="/message/<%= i %>">
+                        <span>🔎</span>
+                    </a>
+                    
+                </div>
+            </li>
+            <% }) %>
+        </ul>
+        <a class="new" href="/new">Create a New Message</a>
+    </body>
+</html>
